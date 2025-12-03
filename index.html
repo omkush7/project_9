@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CityTimes Online Magazine</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f5f7;
+        }
+
+        header {
+            background: #202946;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #e1e4f5;
+        }
+
+        nav {
+            background: #343f63;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #f4f5ff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 15px 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #d4d7e4;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #202946;
+            margin-top: 0;
+        }
+
+        /* Featured Articles */
+        .featured-article {
+            border-bottom: 1px solid #e1e4f0;
+            padding: 12px 0;
+        }
+
+        .featured-article:last-child {
+            border-bottom: none;
+        }
+
+        .tag {
+            background: #ffcc33;
+            color: #202946;
+            padding: 2px 6px;
+            font-size: 11px;
+            border-radius: 4px;
+            margin-right: 6px;
+        }
+
+        .headline {
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        /* Topic sections (News / Tech / Lifestyle) */
+        .article {
+            border-bottom: 1px solid #e1e4f0;
+            padding: 8px 0;
+        }
+
+        .article:last-child {
+            border-bottom: none;
+        }
+
+        .article-title {
+            font-weight: bold;
+        }
+
+        .category-label {
+            font-size: 12px;
+            color: #555;
+        }
+
+        /* Subscription box */
+        form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        form input, form select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 4px;
+            border: 1px solid #c2c7de;
+        }
+
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #202946;
+            color: white;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        form button:hover {
+            background: #151b30;
+        }
+
+        .small-note {
+            font-size: 12px;
+            color: #666;
+        }
+
+        footer {
+            background: #202946;
+            color: #dde0f0;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 10px;
+        }
+
+        /* Simple layout: two columns for topic sections on big screens */
+        .topics {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .topics {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>CityTimes Online Magazine</h1>
+        <p>Your daily dose of news, tech & lifestyle in one place.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#featured">Featured</a>
+        <a href="#topics">Topics</a>
+        <a href="#subscription">Subscribe</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- FEATURED ARTICLES SECTION -->
+        <section id="featured">
+            <h2>⭐ Featured Articles</h2>
+
+            <div class="featured-article">
+                <span class="tag">Top Story</span>
+                <span class="headline">City introduces new eco-friendly public transport plan</span>
+                <p class="category-label">Category: News | Posted: Today</p>
+                <p>The city government announced a new initiative to make public transport cleaner and faster.</p>
+            </div>
+
+            <div class="featured-article">
+                <span class="tag">Featured</span>
+                <span class="headline">5 gadgets that can boost your productivity in 2025</span>
+                <p class="category-label">Category: Technology | Posted: 2 days ago</p>
+                <p>From smart planners to AI note-takers, explore the tools that can upgrade your study and work.</p>
+            </div>
+        </section>
+
+        <!-- TOPIC SECTIONS (NEWS, TECH, LIFESTYLE) -->
+        <section id="topics">
+            <h2>📰 Topics</h2>
+            <div class="topics">
+
+                <!-- NEWS -->
+                <div>
+                    <h3>News</h3>
+
+                    <div class="article">
+                        <p class="article-title">Local park renovation completed, opens to public</p>
+                        <p class="category-label">News • City</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">College announces new scholarship program for students</p>
+                        <p class="category-label">News • Education</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Weekend traffic changes: roads to avoid</p>
+                        <p class="category-label">News • Traffic</p>
+                    </div>
+                </div>
+
+                <!-- TECHNOLOGY -->
+                <div>
+                    <h3>Technology</h3>
+
+                    <div class="article">
+                        <p class="article-title">Beginner’s guide to Artificial Intelligence</p>
+                        <p class="category-label">Technology • AI</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Tips for building your first website as a student</p>
+                        <p class="category-label">Technology • Web Dev</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Smartphone security: 7 habits to stay safe online</p>
+                        <p class="category-label">Technology • Security</p>
+                    </div>
+                </div>
+
+                <!-- LIFESTYLE -->
+                <div>
+                    <h3>Lifestyle</h3>
+
+                    <div class="article">
+                        <p class="article-title">Simple morning routine to start your day better</p>
+                        <p class="category-label">Lifestyle • Health</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Budget travel: exploring your city like a tourist</p>
+                        <p class="category-label">Lifestyle • Travel</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">How to balance studies, work, and hobbies</p>
+                        <p class="category-label">Lifestyle • Student Life</p>
+                    </div>
+                </div>
+
+                <!-- ENTERTAINMENT -->
+                <div>
+                    <h3>Entertainment</h3>
+
+                    <div class="article">
+                        <p class="article-title">Top 5 web series to binge this weekend</p>
+                        <p class="category-label">Entertainment • OTT</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Music playlist ideas for study and focus</p>
+                        <p class="category-label">Entertainment • Music</p>
+                    </div>
+
+                    <div class="article">
+                        <p class="article-title">Campus events you shouldn’t miss this month</p>
+                        <p class="category-label">Entertainment • Campus</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SUBSCRIPTION SECTION -->
+        <section id="subscription">
+            <h2>📬 Subscribe to CityTimes</h2>
+            <p>Get the latest articles directly in your inbox.</p>
+
+            <!-- Demo subscription form (no backend) -->
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="name@example.com" required>
+
+                <label for="plan">Subscription Plan</label>
+                <select id="plan" required>
+                    <option value="">-- Select Plan --</option>
+                    <option>Free – Weekly newsletter</option>
+                    <option>Basic – Daily highlights</option>
+                    <option>Premium – Full access & archives</option>
+                </select>
+
+                <button type="submit">Subscribe</button>
+            </form>
+            <p class="small-note">*This form is for a college project demo only. No real emails will be sent.</p>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>ℹ About CityTimes</h2>
+            <p>
+                <strong>CityTimes Online Magazine</strong> is a demo news portal created as a student project.
+                It covers news, technology, lifestyle, and entertainment topics with a clean and simple layout.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 CityTimes Online Magazine | Student Project | Made for Web Design Practical
+    </footer>
+
+</body>
+</html>
